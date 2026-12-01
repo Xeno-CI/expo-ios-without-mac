@@ -1,0 +1,20 @@
+name: iOS build on a box Mac
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: xenoci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx expo prebuild --platform ios --no-install
+      - run: cd ios && pod install
+      - run: >
+          xcodebuild -workspace ios/ExpoIosWithoutMac.xcworkspace -scheme ExpoIosWithoutMac
+          -sdk iphonesimulator -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO build
