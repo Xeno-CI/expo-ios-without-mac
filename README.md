@@ -1,6 +1,6 @@
 # Expo iOS build without a Mac
 
-A plain Expo app that builds and tests for iOS from Windows or Linux with [box](https://xenoci.com/?ref=gh-expo-ios-without-mac). The app itself is what the Expo generator makes; nothing in it is specific to box.
+A plain Expo app that builds for iOS from Windows or Linux with [box](https://xenoci.com/?ref=gh-expo-ios-without-mac). The app itself is what the Expo generator makes; nothing in it is specific to box.
 
 ## One line
 
@@ -19,7 +19,7 @@ git clone https://github.com/Xeno-CI/expo-ios-without-mac && cd expo-ios-without
 box build --platform ios
 ```
 
-box sends the folder to a real Mac, builds it and returns the log, test results with file and line, and screenshots. Your first GitHub sign-in adds $10 of credit, valid for 1 year. iOS time is $0.05 per started minute ([pricing](https://docs.xenoci.com/reference/pricing)).
+box sends the folder to a real Mac, builds it and returns the log, with each error as file and line, and screenshots. Your first GitHub sign-in adds $10 of credit, valid for 1 year. iOS time is $0.05 per started minute ([pricing](https://docs.xenoci.com/reference/pricing)).
 
 ## GitHub Actions on a box Mac
 
